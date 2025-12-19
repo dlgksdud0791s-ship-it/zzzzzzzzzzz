@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'YeogiOttaeJalnan';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap');
+
+.font01{
+    font-family:'YeogiOttaeJalnan';
+    font-size: 36px ;
+    letter-spacing:8px ;
+    line-height: 40px ;
+}
+.font02{
+      font-family:'YeogiOttaeJalnan';
+    font-size: 24px;
+    letter-spacing:8px ;
+    line-height: 33px;
+}
+.font03{
+      font-family: 'Noto Snas KR'
+    font-size  16px;
+    letter-spacing:8px ;
+    line-height: 33px;}
+
+.font04{}
+.font05{}
+.font06{}
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+}
+/* index */
+
+video{
+    position: absolute;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: 1;
+}
+.top{
+    position: absolute;
+    z-index: 10;
+    min-width: 100%;
+    min-height: 100vh;
+}
+.top > img{
+    display: block;
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* sub style */
+
+.b01{width: 100%; height:626px;background-image: 
+    url(img/b01_bg.png)}
+.b02{width: 100%; height:573px;background-image:
+    url(img/b02_bg.png)}
+.b03{width: 100%; height: 672px;background-image: url(
+    img/b03_bg.png
+)}
+.b04{width: 100%; height: 672px;background-image: url(
+    img/b04_bg.png
+)}
+.b05{width: 100%; height: 672px;background-image: url(
+    img/b03_bg.png
+)}
+.b06{width: 100%; height: 672px;background-image: url(
+    img/b04_bg.png
+)}
+.b07{width: 100%; height: 1036px;background-color:rgba(102, 187, 208, 1)}
+.b08{width: 100%; height: 162px;background-color: rgba(247, 159, 200, 1)}
+
+
